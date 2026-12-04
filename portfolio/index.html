@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Selected web design and development projects by Andre Rosemann, including storefronts, product pages, and layout experiments.">
+    <title>Portfolio | Andre Rosemann</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="../assets/img/favicons/site.webmanifest">
+    <link rel="stylesheet" href="../assets/css/custom.css">
+    <!-- Styles for Cookie Consent Popup Message -->
+    <link href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../">Andre Rosemann</a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="../">Home</a><a href="./" aria-current="page">Portfolio</a><a href="../store/">Store</a><a href="../contact/">Contact</a></nav>
+    </header>
+    <main>
+      <section class="page-intro">
+        <p class="eyebrow">A selection of recent work</p>
+        <h1>Projects and experiments.</h1>
+        <p>Web pages exploring layout, visual identity, and clear product storytelling.</p>
+      </section>
+      <section class="work-section portfolio-grid" aria-label="All projects">
+        <div class="project-grid">
+          <article class="project-card"><a href="project-hero/index-1.html"><img src="../assets/img/project-hero.png" alt="Preview of the hero page project" loading="lazy"><div class="project-card-copy"><h3>Hero Page Design</h3><p>A responsive hero page concept</p></div></a></article>
+          <article class="project-card"><a href="fashion/"><img src="../assets/img/project-fashion.jpg" alt="Preview of Snazzy Fashions" loading="lazy"><div class="project-card-copy"><h3>Snazzy Fashions</h3><p>A fashion storefront concept</p></div></a></article>
+          <article class="project-card"><a href="crypto-wallet/"><img src="../assets/img/project-crypto-wallet.jpg" alt="Preview of Snazzy Crypto Wallet" loading="lazy"><div class="project-card-copy"><h3>Snazzy Crypto Wallet</h3><p>A cryptocurrency product page</p></div></a></article>
+          <article class="project-card"><a href="project-multi-column/"><img src="../assets/img/project-multi-col.png" alt="Preview of the multi-column layout project" loading="lazy"><div class="project-card-copy"><h3>Multi-column Layouts</h3><p>A responsive gallery of UI sections</p></div></a></article>
+          <article class="project-card"><a href="../store/"><img src="../assets/img/project-store.png" alt="Preview of the online book store" loading="lazy"><div class="project-card-copy"><h3>Book Store</h3><p>A hand-picked web design reading list</p></div></a></article>
+          <article class="project-card"><a href="smoothies/"><img src="../assets/img/project-smoothie.jpg" alt="Preview of Smooth Smoothies" loading="lazy"><div class="project-card-copy"><h3>Smooth Smoothies</h3><p>A fruit-forward landing page</p></div></a></article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><p>© 2026 Andre Rosemann</p><div class="footer-links"><a href="../privacy.html">Privacy</a><a href="https://ie.linkedin.com/in/andr%C3%A9-felipe-rosemann-14a1ba186" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/AndreRDorset" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+    <!-- JavaScript for Cookie Consent Popup Message -->
+    <script src="../assets/js/privacy-consent.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" data-cfasync="false"></script>
+    <script>
+      window.cookieconsent.initialise({
+        "palette": { "popup": { "background": "#000" }, "button": { "background": "#f1d600" } },
+        "type": "opt-in",
+        "revokable": true,
+        "cookie": { "expiryDays": 180 },
+        "content": {
+          "message": "This site uses optional analytics and session replay. Accept to enable Google Tag Manager and Inspectlet, or reject to keep them off.",
+          "allow": "Accept",
+          "deny": "Reject",
+          "dismiss": "Reject",
+          "link": "Privacy notice",
+          "href": "https://andrerdorset.github.io/privacy.html"
+        },
+        onInitialise: function (status) {
+          if (this.hasConsented()) window.startOptionalTracking();
+        },
+        onStatusChange: function (status, chosenBefore) {
+          if (this.hasConsented()) window.startOptionalTracking();
+          else if (chosenBefore) window.location.reload();
+        },
+        onRevokeChoice: function () { window.location.reload(); }
+      });
+    </script>
+  </body>
+</html>

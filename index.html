@@ -1,70 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/global.css">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <style type="text/tailwindcss">
-        header, footer {
-          @apply pt-8 px-[9%] pb-[42px] md:py-[3%] md:px-[20%];
-        }
-        header h1 {
-          @apply font-sans text-center tracking-tighter text-5xl;
-        }
-        header h2 {
-          @apply font-sans text-2xl;
-        }
-        section {   
-          @apply pt-8 px-[9%] pb-[42px] md:py-[3%] md:px-[20%];
-        }
-        section h2 {   
-          @apply mt-8;
-        }
-        section h3 {   
-          @apply mt-6 font-bold text-lg;
-        }
-        section p {   
-          @apply mb-4;
-        }
-    </style>
-
-    <link rel="apple-touch-icon" sizes="180x180"
-      href="./assets/img/favicons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32"
-      href="./assets/img/favicons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16"
-      href="./assets/img/favicons/favicon-16x16.png">
-    <link rel="manifest" href="../assets/img/favicons/site.webmanifest">
-
-    <title>AndreRDorset | Full-Stack Developer</title>
-    <meta name="description" content="Welcome to my website.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Andre Rosemann is a full-stack developer sharing web projects and experiments from Dublin, Ireland.">
+    <title>Andre Rosemann | Full-Stack Developer</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="assets/img/favicons/site.webmanifest">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <!-- Styles for Cookie Consent Popup Message -->
+    <link href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" rel="stylesheet">
   </head>
-
   <body>
-    <header>
-      <h1>Andre's Website</h1>
-      <h2>Full-Stack Developer</h2>
-      <img src="./assets/img/undraw_code-thinking_tqs9.svg" alt="Avatar">
-    </header>
-
+    <nav class="site-header" aria-label="Main navigation">
+      <a class="wordmark" href="./">Andre Rosemann</a>
+      <div class="site-nav">
+        <a href="./" aria-current="page">Home</a>
+        <a href="portfolio/">Portfolio</a>
+        <a href="store/">Store</a>
+        <a href="contact/">Contact</a>
+      </div>
+    </nav>
     <main>
-      <section>
-        <p>This website is to showcase my learning progress in web
-          development.</p>
-
-        <h3>Sample Web Pages</h3>
-        <p><a href="exercises/page-1.html">A Tale of Two Cities</a></p>
-        <p><a href="exercises/page-2.html">Purple Rain</a></p>
-        <p><a href="exercises/page-3.html">Web Page with Sections</a></p>
-        <p><a href="exercises/page-4.html">Vincent van Gogh</a></p>
-        <p><a href="exercises/page-5.html">Irish Tourism</a></p>
-        <p><a href="exercises/hero-text.html">Hero block with animated text</a></p>
-        <p><a href="exercises/hero-image.html">Hero block with background image</a></p>
-        <p><a href="exercises/hero-video.html">Hero block with background video</a></p>
+      <header class="hero">
+        <p class="eyebrow">Full-stack developer · Dublin, Ireland</p>
+        <h1>Building useful things for the web.</h1>
+        <p class="hero-copy">I’m Andre, a developer learning by making. This site brings together selected projects, experiments, and the ideas behind them.</p>
+        <a class="text-link" href="portfolio/">Explore my work <span aria-hidden="true">↗</span></a>
+      </header>
+      <section class="work-section" aria-labelledby="featured-work">
+        <div class="section-heading">
+          <h2 id="featured-work">Selected projects</h2>
+          <a href="portfolio/">View all projects <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-grid">
+          <div class="col-3 project-card">
+            <a href="portfolio/project-hero/index-1.html">
+              <img src="assets/img/project-hero.png" alt="Preview of a web design hero page" loading="lazy">
+              <div class="project-card-copy"><h3>Hero Page Design</h3><p>A responsive hero page concept</p></div>
+            </a>
+          </div>
+          <div class="col-3 project-card">
+            <a href="portfolio/fashion/">
+              <img src="assets/img/project-fashion.jpg" alt="Preview of the Snazzy Fashions website" loading="lazy">
+              <div class="project-card-copy"><h3>Snazzy Fashions</h3><p>A fashion storefront concept</p></div>
+            </a>
+          </div>
+          <div class="col-3 project-card">
+            <a href="portfolio/crypto-wallet/">
+              <img src="assets/img/project-crypto-wallet.jpg" alt="Preview of the Snazzy Crypto Wallet website" loading="lazy">
+              <div class="project-card-copy"><h3>Snazzy Crypto Wallet</h3><p>A digital wallet product page</p></div>
+            </a>
+          </div>
+        </div>
       </section>
     </main>
-
-    <footer> Andre Rosemann - 2026 </footer>
+    <footer class="site-footer">
+      <p>© 2026 Andre Rosemann</p>
+      <div class="footer-links"><a href="exercises.html">Learning exercises</a><a href="privacy.html">Privacy</a><a href="https://ie.linkedin.com/in/andr%C3%A9-felipe-rosemann-14a1ba186" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/AndreRDorset" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+    </footer>
+    <!-- JavaScript for Cookie Consent Popup Message -->
+    <script src="assets/js/privacy-consent.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" data-cfasync="false"></script>
+    <script>
+      window.cookieconsent.initialise({
+        "palette": { "popup": { "background": "#000" }, "button": { "background": "#f1d600" } },
+        "type": "opt-in",
+        "revokable": true,
+        "cookie": { "expiryDays": 180 },
+        "content": {
+          "message": "This site uses optional analytics and session replay. Accept to enable Google Tag Manager and Inspectlet, or reject to keep them off.",
+          "allow": "Accept",
+          "deny": "Reject",
+          "dismiss": "Reject",
+          "link": "Privacy notice",
+          "href": "https://andrerdorset.github.io/privacy.html"
+        },
+        onInitialise: function (status) {
+          if (this.hasConsented()) window.startOptionalTracking();
+        },
+        onStatusChange: function (status, chosenBefore) {
+          if (this.hasConsented()) window.startOptionalTracking();
+          else if (chosenBefore) window.location.reload();
+        },
+        onRevokeChoice: function () { window.location.reload(); }
+      });
+    </script>
   </body>
 </html>
