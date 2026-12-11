@@ -38,6 +38,8 @@ h1, h2, h3, p { margin-top: 0; }
   background: var(--surface);
 }
 .wordmark {
+  display: block;
+  flex: 0 0 auto;
   color: #fff;
   font-size: 1.15rem;
   font-weight: 700;
@@ -45,6 +47,7 @@ h1, h2, h3, p { margin-top: 0; }
   text-decoration: none;
   white-space: nowrap;
 }
+.wordmark img { display: block; width: 200px; height: 40px; object-fit: contain; }
 .site-nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
 .site-nav a {
   color: #cbd5e1;
@@ -494,6 +497,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .site-header { align-items: flex-start; flex-direction: column; gap: .8rem; padding: 1rem 1.25rem; }
   .site-nav { flex-wrap: wrap; gap: .65rem 1.1rem; }
   .site-nav a { font-size: .88rem; }
+  .wordmark img { width: 180px; }
   .site-nav-bar { padding: .8rem 1.25rem; }
   .site-nav-logo img { width: 180px; }
   .site-nav-menu { padding-right: 1.25rem; padding-left: 1.25rem; }

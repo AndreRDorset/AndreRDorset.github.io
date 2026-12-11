@@ -34,7 +34,8 @@ h1, h2, p { margin-top: 0; }
   padding: 1rem clamp(1.5rem, 5vw, 6rem);
   background: var(--surface);
 }
-.wordmark { color: #fff; font-size: 1.15rem; font-weight: 700; letter-spacing: -.035em; text-decoration: none; }
+.wordmark { display: block; flex: 0 0 auto; line-height: 0; }
+.wordmark img { display: block; width: 200px; height: 40px; object-fit: contain; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: clamp(1rem, 3vw, 2rem); }
 .site-header nav a { color: #cbd5e1; font-size: .95rem; font-weight: 500; text-decoration: none; transition: color 180ms ease; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--accent); }
@@ -117,6 +118,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (max-width: 560px) {
   .site-header { align-items: flex-start; flex-direction: column; gap: .9rem; padding: 1.1rem 1.25rem; }
   .site-header nav { gap: .65rem 1.1rem; }
+  .wordmark img { width: 180px; }
   .books { gap: 2rem 1rem; padding: 0 1.25rem 4rem; }
   .cover-link { height: 58vw; margin-bottom: 1rem; padding: .8rem; }
   .book-info h2 { font-size: 1rem; }
